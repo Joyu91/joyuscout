@@ -59,7 +59,7 @@ Security checks often produce noisy output and hard-to-share results. **JoyuScou
 
 ```bash
 # 1) Install
-git clone https://github.com/joyu/joyuscout.git
+git clone https://github.com/Joyu91/joyuscout.git
 cd joyuscout
 python3 -m pip install -e . --no-deps --no-build-isolation --break-system-packages
 
@@ -216,6 +216,8 @@ Ideas that help the project: new non-destructive checks, better intel correlatio
 
 If JoyuScout is useful to you, consider giving it a ⭐ on GitHub — it helps a lot.
 
+[![Star History Chart](https://api.star-history.com/svg?repos=Joyu91/joyuscout&type=Date)](https://star-history.com/#Joyu91/joyuscout&Date)
+
 ---
 
 ## Español
@@ -241,7 +243,7 @@ Por defecto muestra una **barra de progreso** y un **resumen final** en terminal
 ### Inicio rápido
 
 ```bash
-git clone https://github.com/joyu/joyuscout.git
+git clone https://github.com/Joyu91/joyuscout.git
 cd joyuscout
 python3 -m pip install -e . --no-deps --no-build-isolation --break-system-packages
 
@@ -296,4 +298,4 @@ Se generan en `--output-dir`:
 
 ## License
 
-MIT © [joyu](https://github.com/joyu)
+MIT © [Joyu91](https://github.com/Joyu91)

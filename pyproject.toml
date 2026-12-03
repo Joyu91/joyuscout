@@ -9,7 +9,7 @@ description = "JoyuScout - generic PHP/web vulnerability watch with alerts and c
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
-authors = [{name = "joyu"}]
+authors = [{name = "Joyu91"}]
 keywords = ["security", "php", "vulnerability", "scanner", "monitoring", "cve", "pentest"]
 classifiers = [
   "Programming Language :: Python :: 3",
@@ -23,9 +23,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/joyu/joyuscout"
-Repository = "https://github.com/joyu/joyuscout"
-Issues = "https://github.com/joyu/joyuscout/issues"
+Homepage = "https://github.com/Joyu91/joyuscout"
+Repository = "https://github.com/Joyu91/joyuscout"
+Issues = "https://github.com/Joyu91/joyuscout/issues"
 
 [project.scripts]
 joyuscout = "joyuscout.cli:main"
